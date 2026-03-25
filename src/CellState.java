@@ -1,4 +1,8 @@
-package PACKAGE_NAME;
+package battleship;
 
-public class CellState {
+public enum CellState {
+    BLANK,
+    SHIP,
+    HIT,
+    MISS
 }
